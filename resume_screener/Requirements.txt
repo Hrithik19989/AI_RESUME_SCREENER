@@ -1,0 +1,13 @@
+# AI Resume Screener - Requirements
+# This project uses only Python standard library modules.
+# No third-party packages are required.
+
+# Python version
+# python >= 3.7
+
+# Standard library modules used (no installation needed):
+# - re
+# - os
+# - collections
+# - typing
+# - json

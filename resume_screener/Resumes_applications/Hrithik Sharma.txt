@@ -1,0 +1,46 @@
+Hrithik Sharma
+Machine Learning Engineer
+hrithiks.19989@gmail.com  •  +91 89795 36709  •  linkedin.com/in/hrithik-sharma-516a84204
+hackerrank.com/profile/hrithiks_19989   •   github.com/Hrithik19989   •   kaggle.com/hrithiksharma999
+PROFESSIONAL SUMMARY	
+Dedicated and self-driven Computer Science graduate with hands-on internship experience in AI & ML, actively building expertise through 50+ open-source Python and ML implementations on GitHub. Committed to a career in Machine Learning and AI — with practical skills spanning Deep Learning (PyTorch, TensorFlow, Keras), classical ML algorithms, Computer Vision, and NLP. A consistent problem-solver and fast learner who applies mathematical thinking and adaptability to real-world data challenges. Open to ML Engineer, AI Developer, and Data Science roles.
+ACHIEVEMENTS & CERTIFICATIONS
+
+⭐ HackerRank  hackerrank.com/profile/hrithiks_19989
+🥇 Gold Badge  Python   •   4-Star Rating  •  Advanced Python programming proficiency
+🥈 Silver Badge  Statistics   •   3-Star Rating  •  Strong quantitative & statistical reasoning
+🏆 Gold Badge  30 Days of Code   •   5-Star Rating  •  Completed all 30-day challenges: data types, OOP, recursion & algorithms
+
+Kaggle  kaggle.com/hrithiksharma999
+▸	🎓 Certificate — Intro to Machine Learning  (April 2026, Kaggle Learn)
+▸	Participated in Housing Prices Competition (regression prediction); 8 public notebooks created for hands-on data exploration.
+EDUCATION
+B.Tech in Computer Science  •  AKTU, Muzaffarnagar	2018 – 2022
+▸	Relevant Coursework: Machine Learning, Deep Learning, Data Structures & Algorithms, Computer Vision, Statistics, Mathematics.
+TECHNICAL SKILLS
+
+Languages	Python, C#
+ML / AI	Linear & Logistic Regression, Decision Trees, Random Forest, KNN, Naive Bayes, Gradient Boosting, K-Means, DBSCAN, Hierarchical Clustering
+Deep Learning	CNNs, Feed-Forward NNs, MLP, PyTorch, TensorFlow, Keras
+Libraries	NumPy, Pandas, scikit-learn, Matplotlib, OpenCV, MediaPipe
+AI APIs	Gemini API, Claude Sonnet API
+Tools	Git, GitHub, Jupyter Notebook, VS Code
+Soft Skills	Problem Solving, Mathematical Thinking, Adaptability, Data Handling, Consistent Self-Learning
+Spoken	English (Fluent), Hindi (Native)
+
+EXPERIENCE
+AI & ML Intern  •  SIZH IT Solutions Pvt. Ltd.	Remote  |  Apr 2026 – Jun 2026
+▸	Worked with the AI & ML team on real project tasks and model development; progressed through Python foundations and AI/ML Phase 2 covering NumPy, Pandas, Matplotlib, and scikit-learn.
+▸	Trained and evaluated supervised ML models — Linear Regression, Logistic Regression, and Decision Trees — on real-world datasets (Titanic, Iris, housing); assessed accuracy via R² scores and confusion matrices.
+▸	Maintained daily coding discipline with structured 8-hour sessions, submitting end-of-day progress summaries to mentor throughout the 3-month program.
+
+PROJECTS & OPEN SOURCE
+Resume Screener  —  Python · NLP · Text Analysis  |  github.com/Hrithik19989/ML_Projects
+▸	Built an NLP-powered screening tool that extracts skills, experience, and education entities from unstructured resumes, ranking candidates via relevance scoring against job descriptions.
+▸	Automated keyword extraction and structured parsing across multiple resume formats, significantly reducing manual evaluation effort.
+Virtual Mouse  —  Python · OpenCV · MediaPipe  |  github.com/Hrithik19989/Virtual-Mouse
+▸	Developed a contactless mouse control system using MediaPipe hand landmark detection and OpenCV, mapping live finger gestures to precise on-screen cursor movements via webcam.
+▸	Optimized frame processing pipeline for low-latency, smooth performance — demonstrating practical Computer Vision application skills.
+GitHub Repository Highlights  github.com/Hrithik19989
+▸	PY_Codes (31 commits) — 50+ implementations: Deep Learning (CNNs, MLP, PyTorch, TensorFlow/Keras), advanced ML (Random Forest, Gradient Boosting, KNN, Naive Bayes, DBSCAN, GMM), Reinforcement Learning (Actor-Critic, MCTS), and Dimensionality Reduction (t-SNE, Isomap, LLE).
+▸	ML_Projects (20 commits, 100% Python) — dedicated end-to-end ML project repo with clean version-controlled implementations.
